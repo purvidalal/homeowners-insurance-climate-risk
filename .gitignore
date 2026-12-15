@@ -1,0 +1,12 @@
+# scratch / old outputs
+_old_outputs/
+data_clean/
+src/__pycache__/
+src/run_nb.sh
+.DS_Store
+.ipynb_checkpoints/
+# private paper-writing notes
+RESULTS_SUMMARY.md
+# large public files (download links in README)
+data_raw/cb_2020_us_zcta520_500k.zip
+data_raw/tab20_zcta520_tract20_natl.txt

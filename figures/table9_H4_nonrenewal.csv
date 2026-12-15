@@ -1,0 +1,12 @@
+,(1) nonrenewal %,(2) nonrenewal %
+ln_elr,0.0674,0.2654***
+ln_elr (se),(0.0416),(0.0947)
+ln_elr:PA,0.2972***,
+ln_elr:PA (se),(0.1131),
+underpriced,,0.0129
+underpriced (se),,(0.0814)
+underpriced:PA,,-0.4098
+underpriced:PA (se),,(0.3760)
+State FE,Yes,Yes
+N,"23,293","23,293"
+R²,0.458,0.449

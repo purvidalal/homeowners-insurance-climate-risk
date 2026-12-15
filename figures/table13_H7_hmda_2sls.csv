@@ -1,0 +1,4 @@
+,den_dti_pct,dti43_pct,den_all_pct
+2SLS coef on ins_dti_points,0.709*,9.273***,0.899
+se,(0.412),(2.997),(0.842)
+N,"16,802","16,802","16,802"

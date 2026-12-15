@@ -1,0 +1,5 @@
+,model,regime,Climate risk (covered),Excluded-peril risk,Location,Property & community,Regulation,climate_share
+0,Premium,Competitive,0.1838,0.0062,0.1903,0.1731,0.0065,0.3283
+1,Premium,Prior approval,0.1828,0.0061,0.1583,0.2378,0.0093,0.3075
+2,Losses,Competitive,0.3199,0.0143,0.2659,0.2072,0.0075,0.3926
+3,Losses,Prior approval,0.2996,0.0192,0.2535,0.2617,0.015,0.3529

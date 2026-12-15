@@ -1,0 +1,5 @@
+,Competitive,Prior approval,Difference (PA − comp),diff_se,diff_p,N
+Baseline (TX excluded: not reported),0.0674,0.3646,0.2972,0.1131,0.0086,23293.0
+Drop CA,0.0723,0.3353,0.263,0.2919,0.3676,21803.0
+Drop CA and WA,0.0719,0.3993,0.3273,0.3811,0.3903,21316.0
+Unweighted,0.0429,0.3454,0.3025,0.0991,0.0023,23293.0

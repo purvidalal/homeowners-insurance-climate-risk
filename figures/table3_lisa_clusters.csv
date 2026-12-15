@@ -1,0 +1,6 @@
+lisa,ZIPs,share_PA,covered_elr_per1000,median_income,premium_pp,pooled_lr,nonrenewal_%
+High-High (subsidizer cluster),3508.0,0.374,0.619,94922.095,2679.484,0.346,1.196
+High-Low,641.0,0.431,0.459,85458.986,2412.221,0.401,0.83
+Low-High,418.0,0.38,0.584,77009.752,2070.757,0.935,0.988
+Low-Low (subsidized cluster),2146.0,0.386,0.468,80287.765,1861.648,1.085,0.854
+Not significant,18059.0,0.363,0.287,82924.877,1648.669,0.533,1.005

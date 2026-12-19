@@ -1,0 +1,21 @@
+sample,outcome,comp,PA,diff,p,N
+all,ln_prem,0.0815,0.0975,0.0159,0.496,24772
+all,ln_loss,0.0287,0.1119,0.0832,0.0301,24772
+all,ln_loss_cred,0.0116,0.0556,0.0441,0.0108,24772
+all,nonrenew_pct,0.0674,0.3646,0.2972,0.0086,23293
+all,nonrenew_ex20,0.0755,0.3479,0.2724,0.0166,23293
+drop catastrophe ZIPs,ln_prem,0.0816,0.0965,0.0149,0.5263,24688
+drop catastrophe ZIPs,ln_loss,0.0257,0.0974,0.0718,0.034,24688
+drop catastrophe ZIPs,ln_loss_cred,0.0097,0.046,0.0362,0.0159,24688
+drop catastrophe ZIPs,nonrenew_pct,0.0677,0.3641,0.2964,0.0095,23213
+drop catastrophe ZIPs,nonrenew_ex20,0.0757,0.3478,0.2721,0.018,23213
+drop CA,ln_prem,0.0839,0.1063,0.0225,0.5187,23282
+drop CA,ln_loss,0.0281,0.0528,0.0247,0.5308,23282
+drop CA,ln_loss_cred,0.0123,0.0398,0.0274,0.2288,23282
+drop CA,nonrenew_pct,0.0723,0.3353,0.263,0.3676,21803
+drop CA,nonrenew_ex20,0.0797,0.3491,0.2694,0.3639,21803
+"drop CA, WA",ln_prem,0.084,0.1259,0.0419,0.2879,22795
+"drop CA, WA",ln_loss,0.0289,0.0472,0.0183,0.6869,22795
+"drop CA, WA",ln_loss_cred,0.0127,0.0404,0.0277,0.3098,22795
+"drop CA, WA",nonrenew_pct,0.0719,0.3993,0.3273,0.3903,21316
+"drop CA, WA",nonrenew_ex20,0.0792,0.4158,0.3366,0.3848,21316

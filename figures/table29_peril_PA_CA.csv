@@ -1,0 +1,28 @@
+sample,outcome,peril,comp,diff,p,N
+all,ln_prem,wf,-0.0079,0.0367,0.0263,24772
+all,ln_prem,hu,0.0321,0.0242,0.24,24772
+all,ln_prem,scs,0.0016,-0.0266,0.6733,24772
+all,ln_loss,wf,-0.0062,0.0422,0.1053,24772
+all,ln_loss,hu,-0.0312,0.0488,0.0366,24772
+all,ln_loss,scs,0.0871,-0.0281,0.7348,24772
+all,nonrenew_pct,wf,-0.0191,0.1331,0.0009,23293
+all,nonrenew_pct,hu,0.0198,0.0921,0.5367,23293
+all,nonrenew_pct,scs,-0.0151,-0.1694,0.3844,23293
+drop CA,ln_prem,wf,-0.0082,0.0082,0.5963,23282
+drop CA,ln_prem,hu,0.0309,0.0354,0.0668,23282
+drop CA,ln_prem,scs,0.0012,-0.0192,0.7776,23282
+drop CA,ln_loss,wf,-0.0073,-0.0155,0.4639,23282
+drop CA,ln_loss,hu,-0.031,0.0683,0.0001,23282
+drop CA,ln_loss,scs,0.0838,-0.0107,0.9007,23282
+drop CA,nonrenew_pct,wf,-0.021,0.067,0.3115,21803
+drop CA,nonrenew_pct,hu,0.0213,0.1034,0.4304,21803
+drop CA,nonrenew_pct,scs,-0.0192,-0.2959,0.2166,21803
+CA vs western competitive states,ln_prem,wf,0.009,0.0374,0.0,3427
+CA vs western competitive states,ln_prem,hu,0.2544,0.011,0.4629,3427
+CA vs western competitive states,ln_prem,scs,0.0807,-0.0742,0.0228,3427
+CA vs western competitive states,ln_loss,wf,0.0024,0.0783,0.0001,3427
+CA vs western competitive states,ln_loss,hu,0.0584,-0.0035,0.7525,3427
+CA vs western competitive states,ln_loss,scs,0.2147,-0.1202,0.0,3427
+CA vs western competitive states,nonrenew_pct,wf,0.0094,0.1574,0.0,3427
+CA vs western competitive states,nonrenew_pct,hu,-0.0498,-0.1881,0.0,3427
+CA vs western competitive states,nonrenew_pct,scs,0.0718,0.1781,0.0,3427

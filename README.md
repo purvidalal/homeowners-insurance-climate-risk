@@ -6,13 +6,13 @@
 term_paper/
   data_raw/      original downloads, never edited
   data_clean/    outputs of notebook 01 (what all analysis notebooks read)
-  notebooks/     01_build_dataset   02_descriptives_maps   03_regressions   04_gbm_shap   05_gwr
+  notebooks/     01_build_dataset   02_descriptives_maps   03_regressions   04_gbm_shap   05_gwr   06_extensions
                  (.ipynb = executed notebook to submit; .py = same code, convert with src/py2nb.py)
   figures/       exported charts and maps for the paper
   src/py2nb.py   converts '# %%' scripts to notebooks
   requirements.txt
 ```
-To rebuild: `pip install -r requirements.txt`, then run notebooks 01 → 05 in order. 01 takes ~30 s; 02–05 take 2–8 minutes each (the state bootstraps and LISA permutations are the slow parts).
+To rebuild: `pip install -r requirements.txt`, then run notebooks 01 → 06 in order. 06 (FIO reconciliation, border pairs, loss-shock event study, robustness) needs `geopandas` and takes ~2 minutes. 01 takes ~30 s; 02–05 take 2–8 minutes each (the state bootstraps and LISA permutations are the slow parts).
 
 ## Raw data (data_raw/)
 | File | Source | Notes |

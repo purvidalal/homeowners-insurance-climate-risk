@@ -53,17 +53,6 @@ To rebuild: `pip install -r requirements.txt`, then run notebooks 01 → 06 in o
 
 Other outputs: `zip_year_panel.parquet` (ZIP × year, for dynamic tests), `zcta_geometry.parquet` (GeoParquet polygons), `state_rate_regime.csv`.
 
-## Known limitations to state in the paper
-* **Texas nonrenewals are missing.** Texas insurers did not report them, and the public file shows exactly 0 for every TX ZIP. They are set to missing in Notebook 01, so all nonrenewal analysis excludes TX.
-* **Catastrophe ZIPs are kept on purpose.** 87 ZIPs have 5-year pooled loss ratios above 5 (Camp Fire/Paradise, CZU, Woolsey/Malibu, Oregon 2020 fires, Hurricanes Laura/Ida). They are real climate losses (~30% of CA, OR and LA losses), flagged `cat_zip` but not dropped. Raw losses are the primary loss measure; Bühlmann credibility-weighted losses (which shrink these ZIPs) are a robustness check.
-* A 5-year window is short for catastrophe risk: realized losses understate expected cat losses in ZIPs that happened not to burn or flood in 2018–22, so realized-loss transfer measures partly capture the catastrophe *load* in premiums, not only cross-subsidy.
-* FIO excludes residual-market (Citizens/FAIR) and surplus-lines policies, which are concentrated in the riskiest areas, so high-risk ZIPs are under-represented. FL coverage is below 50% of premium.
-* FIO reports that its ZIP-level data were not validated individually and contain anomalies; results are reported on pooled/aggregated groups.
-* No policy counts, so ACS owner-occupied units serve as the weight.
-* NRI v1.20 is a forward-looking (2025) risk estimate compared with 2018–22 prices; risk drift over that window is small relative to cross-sectional differences.
-* `el_cat_pp` uses home value (includes land) as the exposure, overstating dwelling value most in high-land-value areas (e.g. coastal CA).
-* The regime is a legal classification; actual regulatory stringency varies within categories (Oh, Sen & Tenekedjieva 2022 measure it from filings).
-
 ## Files not in this repo (download into data_raw/ before running notebook 01)
 * ZCTA boundaries: https://www2.census.gov/geo/tiger/GENZ2020/shp/cb_2020_us_zcta520_500k.zip
 * ZCTA–tract relationship file: https://www2.census.gov/geo/docs/maps-data/data/rel2020/zcta520/tab20_zcta520_tract20_natl.txt

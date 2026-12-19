@@ -1,5 +1,5 @@
 # Term paper: Does homeowners insurance pricing reflect climate risk?
-**Columbia DSI, Data Science Applications in Banking & Insurance (Fall 2026). Purvi Dalal (pd2849). Due Dec 23, 12 pm, Canvas.**
+**Columbia DSI, Data Science Applications in Banking & Insurance**
 
 ## Folder layout
 ```

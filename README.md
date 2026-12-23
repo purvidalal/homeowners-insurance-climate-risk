@@ -57,4 +57,4 @@ Other outputs: `zip_year_panel.parquet` (ZIP × year, for dynamic tests), `zcta_
 * ZCTA boundaries: https://www2.census.gov/geo/tiger/GENZ2020/shp/cb_2020_us_zcta520_500k.zip
 * ZCTA–tract relationship file: https://www2.census.gov/geo/docs/maps-data/data/rel2020/zcta520/tab20_zcta520_tract20_natl.txt
 
-Run notebooks 01 → 05 in order; 01 rebuilds `data_clean/`.
+Run notebooks 01 → 06 in order; 01 rebuilds `data_clean/`.
